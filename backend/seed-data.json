@@ -1,0 +1,645 @@
+{
+ "categories": [
+  {
+   "slug": "new-arrivals",
+   "name": "New Arrivals",
+   "image": "https://i.pinimg.com/736x/fa/17/1e/fa171ed9e8e41eab8e104027c28332bb.jpg",
+   "hover_image": "https://i.pinimg.com/736x/9a/b9/92/9ab9922f915387c4133893cf48f3188c.jpg",
+   "sort_order": 1,
+   "description": "Fresh drops, straight from our studio — the newest earrings, bangles and necklaces."
+  },
+  {
+   "slug": "jewelry",
+   "name": "Jewelry",
+   "image": "https://i.pinimg.com/736x/76/52/5f/76525f102f3b7e63a1958425285ef6dd.jpg",
+   "hover_image": "https://i.pinimg.com/1200x/ec/82/c1/ec82c157cd665f4aed7f9ebb015d137c.jpg",
+   "sort_order": 2,
+   "description": "Earrings, rings and necklace sets — from oxidised silver to festive Kundan."
+  },
+  {
+   "slug": "fashion",
+   "name": "Fashion",
+   "image": "https://i.pinimg.com/736x/4b/c2/97/4bc297036b779d1ed1e298a9feb4b931.jpg",
+   "hover_image": "https://i.pinimg.com/736x/01/3a/e1/013ae1e624689144ac4c3edbbc2f22aa.jpg",
+   "sort_order": 3,
+   "description": "Necklaces, pendants, bracelets and anklets for everyday styling."
+  },
+  {
+   "slug": "hair",
+   "name": "Hair",
+   "image": "https://i.pinimg.com/736x/b0/09/05/b009051e3121e9335c4c04873f65f8c8.jpg",
+   "hover_image": "https://i.pinimg.com/736x/47/4f/2e/474f2eb6486aeb4ae0bd9f18f90fa3e8.jpg",
+   "sort_order": 4,
+   "description": "Scrunchies, pearl pins and hair bands that make every hair day a good one."
+  },
+  {
+   "slug": "bangles",
+   "name": "Bangles",
+   "image": "https://i.pinimg.com/1200x/5b/7d/12/5b7d12d2f1fc21cd2594e3d0b6b41f9a.jpg",
+   "hover_image": "https://i.pinimg.com/736x/d1/83/0d/d1830de7c38f5ef44dcce8bc198c5fad.jpg",
+   "sort_order": 5,
+   "description": "Glass, oxidised and Meenakari bangles handcrafted with love."
+  },
+  {
+   "slug": "bags",
+   "name": "Bags",
+   "image": "https://i.pinimg.com/736x/f8/9b/5d/f89b5de1d4eefe5acf3cddf05c73e214.jpg",
+   "hover_image": "https://i.pinimg.com/1200x/f3/c2/09/f3c20948629f8ea9398941613158a647.jpg",
+   "sort_order": 6,
+   "description": "Jute totes and mini slings that carry your day in style."
+  },
+  {
+   "slug": "gift-combos",
+   "name": "Gifts & Combos",
+   "description": "Curated gift boxes for every occasion — beautifully wrapped and ready to gift.",
+   "image": "https://i.pinimg.com/1200x/ec/a8/c2/eca8c2b89457f39d917bc885be888742.jpg",
+   "hover_image": "https://i.pinimg.com/736x/cf/e1/c3/cfe1c35a5ffb379c525e5a1249fd2b49.jpg",
+   "sort_order": 7,
+   "show_in_menu": 0
+  }
+ ],
+ "products": [
+  {
+   "name": "Antique Silver Oxidized Earrings",
+   "category": "jewelry",
+   "price": 89,
+   "mrp": 149,
+   "images": [
+    "https://i.pinimg.com/1200x/b8/a3/9c/b8a39c5bb8f0ee0810a503631ef85db5.jpg",
+    "https://i.pinimg.com/736x/cb/e6/76/cbe676534fa00a7b85a55322b8d50ecd.jpg"
+   ],
+   "description": "Oxidized earrings with vintage-style jewelry featuring a darkened antique silver finish.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 25,
+   "tags": "earrings,silver,oxidized",
+   "rating": 4.3,
+   "reviews": 128,
+   "is_best_seller": 1,
+   "is_trending": 1,
+   "sort_order": 0,
+   "sku": "BB-101"
+  },
+  {
+   "name": "Pearl Drop Earrings",
+   "category": "jewelry",
+   "price": 129,
+   "mrp": 199,
+   "images": [
+    "https://i.pinimg.com/736x/9e/f3/1f/9ef31f3f50714fbb75e7febe9a44ff9b.jpg",
+    "https://i.pinimg.com/736x/8b/6f/54/8b6f547a28a7e0b73ff5b11cb75c94df.jpg"
+   ],
+   "description": "Elegant pearl drop earrings perfect for any occasion.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 32,
+   "tags": "earrings,pearl",
+   "rating": 4.6,
+   "reviews": 89,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 1,
+   "sku": "BB-102"
+  },
+  {
+   "name": "Kundan Necklace Set",
+   "category": "jewelry",
+   "price": 499,
+   "mrp": 799,
+   "images": [
+    "https://i.pinimg.com/736x/4b/c2/97/4bc297036b779d1ed1e298a9feb4b931.jpg",
+    "https://i.pinimg.com/736x/01/3a/e1/013ae1e624689144ac4c3edbbc2f22aa.jpg"
+   ],
+   "description": "Traditional Kundan necklace set with matching earrings, perfect for festive occasions.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 39,
+   "tags": "necklace,kundan,set",
+   "rating": 4.7,
+   "reviews": 215,
+   "is_best_seller": 1,
+   "is_trending": 1,
+   "sort_order": 2,
+   "sku": "BB-103"
+  },
+  {
+   "name": "Gold Plated Ring",
+   "category": "jewelry",
+   "price": 199,
+   "mrp": 299,
+   "images": [
+    "https://i.pinimg.com/736x/76/52/5f/76525f102f3b7e63a1958425285ef6dd.jpg",
+    "https://i.pinimg.com/1200x/ec/82/c1/ec82c157cd665f4aed7f9ebb015d137c.jpg"
+   ],
+   "description": "Elegant gold plated ring with intricate design.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 46,
+   "tags": "ring,gold",
+   "rating": 4.1,
+   "reviews": 67,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 3,
+   "sku": "BB-104"
+  },
+  {
+   "name": "Glass Bangles Set (12pcs)",
+   "category": "bangles",
+   "price": 399,
+   "mrp": 599,
+   "images": [
+    "https://i.pinimg.com/736x/e6/d0/56/e6d05610d6a2935b7063ff3995858fb7.jpg",
+    "https://i.pinimg.com/1200x/7a/ee/48/7aee48fa0974a9187c4b935a820a31ed.jpg"
+   ],
+   "description": "Mauve-toned glass bangles with traditional craftsmanship and modern aesthetic.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 53,
+   "tags": "bangles,glass,set",
+   "rating": 4.5,
+   "reviews": 342,
+   "is_best_seller": 1,
+   "is_trending": 1,
+   "sort_order": 4,
+   "sku": "BB-201"
+  },
+  {
+   "name": "Oxidized Silver Bangles",
+   "category": "bangles",
+   "price": 249,
+   "mrp": 399,
+   "images": [
+    "https://i.pinimg.com/1200x/5b/7d/12/5b7d12d2f1fc21cd2594e3d0b6b41f9a.jpg",
+    "https://i.pinimg.com/736x/d1/83/0d/d1830de7c38f5ef44dcce8bc198c5fad.jpg"
+   ],
+   "description": "Beautiful oxidized silver bangles with traditional motifs.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 60,
+   "tags": "bangles,silver,oxidized",
+   "rating": 4.2,
+   "reviews": 98,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 5,
+   "sku": "BB-202"
+  },
+  {
+   "name": "Meenakari Bangle Set",
+   "category": "bangles",
+   "price": 549,
+   "mrp": 799,
+   "images": [
+    "https://i.pinimg.com/736x/cf/e1/c3/cfe1c35a5ffb379c525e5a1249fd2b49.jpg",
+    "https://i.pinimg.com/1200x/ec/a8/c2/eca8c2b89457f39d917bc885be888742.jpg"
+   ],
+   "description": "Handcrafted Meenakari bangle set with vibrant colors.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 27,
+   "tags": "bangles,meenakari",
+   "rating": 4.8,
+   "reviews": 176,
+   "is_best_seller": 1,
+   "is_trending": 1,
+   "sort_order": 6,
+   "sku": "BB-203"
+  },
+  {
+   "name": "Necklace & Pendant",
+   "category": "fashion",
+   "price": 199,
+   "mrp": 349,
+   "images": [
+    "https://i.pinimg.com/736x/4b/c2/97/4bc297036b779d1ed1e298a9feb4b931.jpg",
+    "https://i.pinimg.com/736x/01/3a/e1/013ae1e624689144ac4c3edbbc2f22aa.jpg"
+   ],
+   "description": "A versatile duo that defines your neckline, ranging from bold statement pieces to delicate daily wear.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 34,
+   "tags": "necklace,pendant",
+   "rating": 3.9,
+   "reviews": 54,
+   "is_best_seller": 0,
+   "is_trending": 1,
+   "sort_order": 7,
+   "sku": "BB-301"
+  },
+  {
+   "name": "Bracelet & Anklets",
+   "category": "fashion",
+   "price": 79,
+   "mrp": 149,
+   "images": [
+    "https://i.pinimg.com/1200x/1f/0e/c0/1f0ec08055b37427c01d515e6f3fe23c.jpg",
+    "https://i.pinimg.com/1200x/9f/e4/fc/9fe4fcf3c8ed0c2ead8d3d49185dfff3.jpg"
+   ],
+   "description": "Elegant bracelets and anklets for everyday wear.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 41,
+   "tags": "bracelet,anklet",
+   "rating": 4.5,
+   "reviews": 203,
+   "is_best_seller": 1,
+   "is_trending": 1,
+   "sort_order": 8,
+   "sku": "BB-302"
+  },
+  {
+   "name": "Boho Layered Necklace",
+   "category": "fashion",
+   "price": 299,
+   "mrp": 449,
+   "images": [
+    "https://i.pinimg.com/736x/fa/17/1e/fa171ed9e8e41eab8e104027c28332bb.jpg",
+    "https://i.pinimg.com/736x/9a/b9/92/9ab9922f915387c4133893cf48f3188c.jpg"
+   ],
+   "description": "Layered boho necklace set for a trendy look.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 48,
+   "tags": "necklace,boho,layered",
+   "rating": 4.4,
+   "reviews": 112,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 9,
+   "sku": "BB-303"
+  },
+  {
+   "name": "Scrunchie Set (5pcs)",
+   "category": "hair",
+   "price": 149,
+   "mrp": 249,
+   "images": [
+    "https://i.pinimg.com/736x/b0/09/05/b009051e3121e9335c4c04873f65f8c8.jpg",
+    "https://i.pinimg.com/736x/47/4f/2e/474f2eb6486aeb4ae0bd9f18f90fa3e8.jpg"
+   ],
+   "description": "Soft and colorful scrunchie set perfect for all hair types.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 55,
+   "tags": "hair,scrunchie",
+   "rating": 4.6,
+   "reviews": 445,
+   "is_best_seller": 1,
+   "is_trending": 1,
+   "sort_order": 10,
+   "sku": "BB-401"
+  },
+  {
+   "name": "Pearl Hair Pins (6pcs)",
+   "category": "hair",
+   "price": 99,
+   "mrp": 169,
+   "images": [
+    "https://i.pinimg.com/736x/47/4f/2e/474f2eb6486aeb4ae0bd9f18f90fa3e8.jpg",
+    "https://i.pinimg.com/736x/b0/09/05/b009051e3121e9335c4c04873f65f8c8.jpg"
+   ],
+   "description": "Elegant pearl hair pins for styling any hairstyle.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 62,
+   "tags": "hair,pins,pearl",
+   "rating": 4.3,
+   "reviews": 198,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 11,
+   "sku": "BB-402"
+  },
+  {
+   "name": "Floral Hair Band",
+   "category": "hair",
+   "price": 79,
+   "mrp": 129,
+   "images": [
+    "https://i.pinimg.com/736x/9a/b9/92/9ab9922f915387c4133893cf48f3188c.jpg",
+    "https://i.pinimg.com/736x/fa/17/1e/fa171ed9e8e41eab8e104027c28332bb.jpg"
+   ],
+   "description": "Cute floral hair band to brighten up any outfit.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 29,
+   "tags": "hair,band,floral",
+   "rating": 4.2,
+   "reviews": 87,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 12,
+   "sku": "BB-403"
+  },
+  {
+   "name": "Boho Jute Tote Bag",
+   "category": "bags",
+   "price": 599,
+   "mrp": 899,
+   "images": [
+    "https://i.pinimg.com/1200x/13/8b/04/138b04a3ff7041797bb201dc2b6059cf.jpg",
+    "https://i.pinimg.com/1200x/db/b2/ef/dbb2efb445da103b5fe020bcd6f5cc14.jpg"
+   ],
+   "description": "Stylish jute tote bag for everyday use.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 36,
+   "tags": "bag,tote,jute",
+   "rating": 4.5,
+   "reviews": 276,
+   "is_best_seller": 1,
+   "is_trending": 1,
+   "sort_order": 13,
+   "sku": "BB-501"
+  },
+  {
+   "name": "Mini Sling Bag",
+   "category": "bags",
+   "price": 799,
+   "mrp": 1199,
+   "images": [
+    "https://i.pinimg.com/736x/f8/9b/5d/f89b5de1d4eefe5acf3cddf05c73e214.jpg",
+    "https://i.pinimg.com/1200x/f3/c2/09/f3c20948629f8ea9398941613158a647.jpg"
+   ],
+   "description": "Trendy mini sling bag with multiple pockets.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "",
+   "stock": 43,
+   "tags": "bag,sling,mini",
+   "rating": 4.7,
+   "reviews": 189,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 14,
+   "sku": "BB-502"
+  },
+  {
+   "name": "Geometric Hoop Earrings",
+   "category": "new-arrivals",
+   "price": 149,
+   "mrp": 249,
+   "images": [
+    "https://i.pinimg.com/736x/fa/17/1e/fa171ed9e8e41eab8e104027c28332bb.jpg",
+    "https://i.pinimg.com/736x/9a/b9/92/9ab9922f915387c4133893cf48f3188c.jpg"
+   ],
+   "description": "Modern geometric hoop earrings – the latest trend.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "New",
+   "stock": 50,
+   "tags": "earrings,hoop,new",
+   "rating": 4.4,
+   "reviews": 43,
+   "is_best_seller": 1,
+   "is_trending": 0,
+   "sort_order": 15,
+   "sku": "BB-601"
+  },
+  {
+   "name": "Ombre Glass Bangles",
+   "category": "new-arrivals",
+   "price": 449,
+   "mrp": 649,
+   "images": [
+    "https://i.pinimg.com/736x/e6/d0/56/e6d05610d6a2935b7063ff3995858fb7.jpg",
+    "https://i.pinimg.com/1200x/7a/ee/48/7aee48fa0974a9187c4b935a820a31ed.jpg"
+   ],
+   "description": "Beautiful ombre glass bangles just arrived.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "New",
+   "stock": 57,
+   "tags": "bangles,new,ombre",
+   "rating": 4.6,
+   "reviews": 29,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 16,
+   "sku": "BB-602"
+  },
+  {
+   "name": "Celestial Pendant Necklace",
+   "category": "new-arrivals",
+   "price": 229,
+   "mrp": 349,
+   "images": [
+    "https://i.pinimg.com/736x/4b/c2/97/4bc297036b779d1ed1e298a9feb4b931.jpg",
+    "https://i.pinimg.com/736x/01/3a/e1/013ae1e624689144ac4c3edbbc2f22aa.jpg"
+   ],
+   "description": "Star and moon inspired pendant necklace, newly launched.",
+   "details": "• Lightweight and comfortable for all-day wear\n• Skin-friendly, nickel-safe finish\n• Store in the pouch provided, away from water and perfume\n• Ships in Berry Blush gift-ready packaging",
+   "includes": [],
+   "occasion": "",
+   "badge": "New",
+   "stock": 64,
+   "tags": "necklace,celestial,new",
+   "rating": 4.5,
+   "reviews": 18,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 17,
+   "sku": "BB-603"
+  },
+  {
+   "name": "Bridal Bliss Kit",
+   "category": "gift-combos",
+   "price": 1299,
+   "mrp": 1999,
+   "images": [
+    "https://i.pinimg.com/1200x/ec/a8/c2/eca8c2b89457f39d917bc885be888742.jpg",
+    "https://i.pinimg.com/736x/cf/e1/c3/cfe1c35a5ffb379c525e5a1249fd2b49.jpg"
+   ],
+   "description": "Complete bridal accessory set including Kundan necklace, matching earrings, glass bangles set, maang tikka, and hair accessories. Perfect for the big day.",
+   "details": "• Comes in a premium Berry Blush gift box with a handwritten note card\n• Free gift wrapping\n• Ideal for gifting — just add your message at checkout",
+   "includes": [
+    "Kundan Necklace",
+    "Matching Earrings",
+    "Glass Bangles (12 pcs)",
+    "Maang Tikka",
+    "Pearl Hair Pins"
+   ],
+   "occasion": "Wedding",
+   "badge": "Best Seller",
+   "stock": 15,
+   "tags": "gift,combo,wedding",
+   "rating": 4.9,
+   "reviews": 87,
+   "is_best_seller": 1,
+   "is_trending": 0,
+   "sort_order": 100,
+   "sku": "BB-G1"
+  },
+  {
+   "name": "Birthday Sparkle Box",
+   "category": "gift-combos",
+   "price": 699,
+   "mrp": 1099,
+   "images": [
+    "https://i.pinimg.com/736x/76/52/5f/76525f102f3b7e63a1958425285ef6dd.jpg",
+    "https://i.pinimg.com/1200x/ec/82/c1/ec82c157cd665f4aed7f9ebb015d137c.jpg"
+   ],
+   "description": "Curated birthday gift box with trendy accessories. Includes oxidized earrings, bracelet, scrunchie set, and a tote bag – all beautifully gift-wrapped.",
+   "details": "• Comes in a premium Berry Blush gift box with a handwritten note card\n• Free gift wrapping\n• Ideal for gifting — just add your message at checkout",
+   "includes": [
+    "Oxidized Earrings",
+    "Bracelet",
+    "Scrunchie Set (5 pcs)",
+    "Mini Tote Bag"
+   ],
+   "occasion": "Birthday",
+   "badge": "Popular",
+   "stock": 18,
+   "tags": "gift,combo,birthday",
+   "rating": 4.7,
+   "reviews": 134,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 101,
+   "sku": "BB-G2"
+  },
+  {
+   "name": "Festival Glow Combo",
+   "category": "gift-combos",
+   "price": 899,
+   "mrp": 1399,
+   "images": [
+    "https://i.pinimg.com/736x/e6/d0/56/e6d05610d6a2935b7063ff3995858fb7.jpg",
+    "https://i.pinimg.com/1200x/7a/ee/48/7aee48fa0974a9187c4b935a820a31ed.jpg"
+   ],
+   "description": "Embrace the festive spirit with this combo – includes Meenakari bangles, Kundan earrings, floral hair band, and a gold plated ring.",
+   "details": "• Comes in a premium Berry Blush gift box with a handwritten note card\n• Free gift wrapping\n• Ideal for gifting — just add your message at checkout",
+   "includes": [
+    "Meenakari Bangles",
+    "Kundan Earrings",
+    "Floral Hair Band",
+    "Gold Plated Ring"
+   ],
+   "occasion": "Festival",
+   "badge": "Festival Special",
+   "stock": 21,
+   "tags": "gift,combo,festival",
+   "rating": 4.8,
+   "reviews": 202,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 102,
+   "sku": "BB-G3"
+  },
+  {
+   "name": "BFF Duo Pack",
+   "category": "gift-combos",
+   "price": 549,
+   "mrp": 849,
+   "images": [
+    "https://i.pinimg.com/1200x/1f/0e/c0/1f0ec08055b37427c01d515e6f3fe23c.jpg",
+    "https://i.pinimg.com/1200x/9f/e4/fc/9fe4fcf3c8ed0c2ead8d3d49185dfff3.jpg"
+   ],
+   "description": "Share the love! Two matching bracelet sets, two pairs of pearl earrings, and two scrunchie sets. Perfect for gifting to your best friend.",
+   "details": "• Comes in a premium Berry Blush gift box with a handwritten note card\n• Free gift wrapping\n• Ideal for gifting — just add your message at checkout",
+   "includes": [
+    "2x Bracelet Sets",
+    "2x Pearl Earrings",
+    "2x Scrunchies"
+   ],
+   "occasion": "Friendship",
+   "badge": "Friendship",
+   "stock": 24,
+   "tags": "gift,combo,friendship",
+   "rating": 4.6,
+   "reviews": 98,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 103,
+   "sku": "BB-G4"
+  },
+  {
+   "name": "Everyday Glam Set",
+   "category": "gift-combos",
+   "price": 399,
+   "mrp": 649,
+   "images": [
+    "https://i.pinimg.com/736x/b0/09/05/b009051e3121e9335c4c04873f65f8c8.jpg",
+    "https://i.pinimg.com/736x/47/4f/2e/474f2eb6486aeb4ae0bd9f18f90fa3e8.jpg"
+   ],
+   "description": "Perfect everyday accessories kit with a layered necklace, stud earrings, hair pins, and a mini sling bag for on-the-go glam.",
+   "details": "• Comes in a premium Berry Blush gift box with a handwritten note card\n• Free gift wrapping\n• Ideal for gifting — just add your message at checkout",
+   "includes": [
+    "Layered Necklace",
+    "Stud Earrings",
+    "Pearl Hair Pins (3 pcs)",
+    "Mini Sling Bag"
+   ],
+   "occasion": "Daily",
+   "badge": "Daily Wear",
+   "stock": 27,
+   "tags": "gift,combo,daily",
+   "rating": 4.4,
+   "reviews": 61,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 104,
+   "sku": "BB-G5"
+  },
+  {
+   "name": "Luxury Anniversary Box",
+   "category": "gift-combos",
+   "price": 1599,
+   "mrp": 2499,
+   "images": [
+    "https://i.pinimg.com/736x/9e/f3/1f/9ef31f3f50714fbb75e7febe9a44ff9b.jpg",
+    "https://i.pinimg.com/736x/8b/6f/54/8b6f547a28a7e0b73ff5b11cb75c94df.jpg"
+   ],
+   "description": "A luxury gift box with premium accessories including a pearl necklace, diamond-cut earrings, oxidized silver bangles, and a designer handbag.",
+   "details": "• Comes in a premium Berry Blush gift box with a handwritten note card\n• Free gift wrapping\n• Ideal for gifting — just add your message at checkout",
+   "includes": [
+    "Pearl Necklace",
+    "Diamond Cut Earrings",
+    "Oxidized Silver Bangles",
+    "Designer Mini Bag"
+   ],
+   "occasion": "Anniversary",
+   "badge": "Premium",
+   "stock": 30,
+   "tags": "gift,combo,anniversary",
+   "rating": 4.9,
+   "reviews": 44,
+   "is_best_seller": 0,
+   "is_trending": 0,
+   "sort_order": 105,
+   "sku": "BB-G6"
+  }
+ ]
+}
